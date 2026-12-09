@@ -17,6 +17,11 @@ public class MainMenu : MonoBehaviour
         settingsPanel.SetActive(false);
     }
 
+        public void OpenLevelSelect()
+    {
+        SceneManager.LoadScene("LevelSelect");
+    }
+    
     public void StartGame()
     {
         SceneManager.LoadScene("Level1"); 
